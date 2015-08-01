@@ -11,6 +11,8 @@
 
 ### Styles
 * All `.scss` files under `/public/components` are picked up by gulp automatically.
+* Vendor `.scss` files are included in the `/public/components/_global/base.scss`
 
-### Vendor styles
-TBD
+### Templates
+* (temporary solution) templates are copied one-by-one to the same file structure
+* (planned) templates should be concatenated and added to the `app.min.js` file using `templateCache`
